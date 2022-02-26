@@ -6,6 +6,8 @@ Update: Download, tidy, and export data to Elmer via R.
 
 In Elmer, you can find staged tables in `stg.ofm_apr_intercensal`, `stg.ofm_apr_postcensal`, and `stg.ofm_apr_postcensal_housing`.
 
+3. Once staging tables have been officially incorporated to the main tables, knit the .Rmd in subfolder `process > OFM > summary` to view an html data summary of post-censal estimates in Elmer.
+
 # CHAS data import
 The python script [is here](https://github.com/psrc/housing-metrics/blob/main/process/CHAS/CHAS_ETL/CHAS_ETL/CHAS_ETL.py) for importing CHAS data into Elmer. The script reads CHAS data from the HUD website, downloads it, unzips it, and puts in the Elmer staging database. The data website is here: ttps://www.huduser.gov/portal/datasets/cp.html. The background info is here: http://aws-linux/mediawiki/index.php/Comprehensive_Housing_Affordability_Strategy_(CHAS)
 

@@ -1,5 +1,5 @@
 # OFM April 1 data 
-Update: Download, tidy, and export data to Elmer via R.
+Update: Download, tidy, and export data to staging area in Elmer via R.
 
 1. Open files: `config.R`, `run.R`
 2. Follow instructions in `run.R` and run line by line where necessary.

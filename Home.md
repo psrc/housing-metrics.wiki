@@ -22,11 +22,14 @@ Additional background info can be found here: http://aws-linux/mediawiki/index.p
 After the data has been put in the staging database, addition scripts in `process/CHAS` is used to put the data into facts and dimensions and add geographic information.
 
 ## CHAS Query API
-**CHAS_API.R** allows you to query county level summaries for the PSRC region via the [CHAS API](https://www.huduser.gov/portal/dataset/chas-api.html). Tract level data is not available but the following summaries can be obtained via API:
+**CHAS_API.R** allows you to query county level summaries for the PSRC region via the [CHAS API](https://www.huduser.gov/portal/dataset/chas-api.html). Running the script 'as-is' will pull the latest county-level data for the region. 
+
+The API is equivalent to the `Query` tab on their [interface](https://www.huduser.gov/portal/datasets/cp.html). 
+
+Tract level data is not available but the following summaries can be obtained via API:
 * Nation
 * State
 * County
 * MCD
 * Place
 
-The API is equivalent to the `Query` tab on their [interface](https://www.huduser.gov/portal/datasets/cp.html). 
